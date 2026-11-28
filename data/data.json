@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T00:16:38.949Z",
+  "updated_at": "2026-11-28T22:38:00.544Z",
   "rows": [
     {
       "report_date": "2026-01-15",
@@ -17323,14 +17323,14 @@
       "app_name": "한컴독스",
       "os_type": "android",
       "bundle_id": "com.hancom.docs.suite",
-      "request_count": 158237,
-      "attempt_count": 157075,
-      "fill_count": 89684,
-      "impression_count": 66810,
-      "click_count": 332,
-      "revenue_usd": 95.33224089,
-      "net_revenue_usd": 81.03240476,
-      "revenue_krw": 128699
+      "request_count": 185317,
+      "attempt_count": 227055,
+      "fill_count": 114272,
+      "impression_count": 76451,
+      "click_count": 1068,
+      "revenue_usd": 166.8675633,
+      "net_revenue_usd": 141.83742881,
+      "revenue_krw": 225271
     },
     {
       "report_date": "2026-11-27",
@@ -17338,14 +17338,14 @@
       "app_name": "한컴독스",
       "os_type": "iphone",
       "bundle_id": "com.hancom.docs.app",
-      "request_count": 633730,
-      "attempt_count": 1115653,
-      "fill_count": 216754,
-      "impression_count": 168916,
-      "click_count": 446,
-      "revenue_usd": 138.36826674,
-      "net_revenue_usd": 117.61302673,
-      "revenue_krw": 186797
+      "request_count": 770435,
+      "attempt_count": 1593798,
+      "fill_count": 332270,
+      "impression_count": 257991,
+      "click_count": 1427,
+      "revenue_usd": 219.00719393,
+      "net_revenue_usd": 186.15611484,
+      "revenue_krw": 295660
     },
     {
       "report_date": "2026-11-27",
@@ -17353,14 +17353,14 @@
       "app_name": "한컴오피스",
       "os_type": "android",
       "bundle_id": "com.hancom.office.editor.netffice",
-      "request_count": 0,
-      "attempt_count": 251539,
-      "fill_count": 47415,
-      "impression_count": 26400,
-      "click_count": 196,
-      "revenue_usd": 31.367023,
-      "net_revenue_usd": 26.66196955,
-      "revenue_krw": 42345
+      "request_count": 190284,
+      "attempt_count": 356885,
+      "fill_count": 79095,
+      "impression_count": 44194,
+      "click_count": 348,
+      "revenue_usd": 54.723969,
+      "net_revenue_usd": 46.51537365,
+      "revenue_krw": 73877
     },
     {
       "report_date": "2026-11-27",
@@ -17368,14 +17368,14 @@
       "app_name": "한컴오피스",
       "os_type": "iphone",
       "bundle_id": "com.hancom.office.suite.netffice24",
-      "request_count": 0,
-      "attempt_count": 5857,
-      "fill_count": 1917,
-      "impression_count": 807,
-      "click_count": 12,
-      "revenue_usd": 1.340735,
-      "net_revenue_usd": 1.13962475,
-      "revenue_krw": 1810
+      "request_count": 4492,
+      "attempt_count": 6929,
+      "fill_count": 2933,
+      "impression_count": 1163,
+      "click_count": 17,
+      "revenue_usd": 2.179661,
+      "net_revenue_usd": 1.85271185,
+      "revenue_krw": 2943
     },
     {
       "report_date": "2026-11-27",
@@ -17383,14 +17383,14 @@
       "app_name": "한컴오피스 viewer",
       "os_type": "android",
       "bundle_id": "com.tf.thinkdroid.viewer",
-      "request_count": 0,
-      "attempt_count": 2810662,
-      "fill_count": 277848,
-      "impression_count": 203187,
-      "click_count": 56382,
-      "revenue_usd": 5123.40465626,
-      "net_revenue_usd": 4354.89395782,
-      "revenue_krw": 6916596
+      "request_count": 1916514,
+      "attempt_count": 26303109,
+      "fill_count": 471361,
+      "impression_count": 300058,
+      "click_count": 101322,
+      "revenue_usd": 7706.15180944,
+      "net_revenue_usd": 6550.22903802,
+      "revenue_krw": 10403305
     },
     {
       "report_date": "2026-11-27",
@@ -17398,14 +17398,14 @@
       "app_name": "한컴오피스 viewer",
       "os_type": "iphone",
       "bundle_id": "com.haansoft.HancomOfficeViewer",
-      "request_count": 0,
-      "attempt_count": 1081994,
-      "fill_count": 188674,
-      "impression_count": 50039,
-      "click_count": 422,
-      "revenue_usd": 116.818952,
-      "net_revenue_usd": 99.2961092,
-      "revenue_krw": 157706
+      "request_count": 412694,
+      "attempt_count": 1248787,
+      "fill_count": 220333,
+      "impression_count": 65030,
+      "click_count": 532,
+      "revenue_usd": 137.87128873,
+      "net_revenue_usd": 117.19059542,
+      "revenue_krw": 186126
     },
     {
       "report_date": "2026-11-27",
@@ -17413,14 +17413,14 @@
       "app_name": "한컴오피스(Global)",
       "os_type": "android",
       "bundle_id": "com.hancom.office.editor.global",
-      "request_count": 0,
-      "attempt_count": 4099,
-      "fill_count": 697,
-      "impression_count": 351,
-      "click_count": 18,
-      "revenue_usd": 2.632704,
-      "net_revenue_usd": 2.2377984,
-      "revenue_krw": 3554
+      "request_count": 1707,
+      "attempt_count": 5592,
+      "fill_count": 1063,
+      "impression_count": 503,
+      "click_count": 30,
+      "revenue_usd": 3.411388,
+      "net_revenue_usd": 2.8996798,
+      "revenue_krw": 4605
     },
     {
       "report_date": "2026-11-27",
@@ -17428,14 +17428,14 @@
       "app_name": "한컴오피스(Global)",
       "os_type": "iphone",
       "bundle_id": "com.hancom.office.editor.global",
-      "request_count": 0,
-      "attempt_count": 180,
-      "fill_count": 35,
-      "impression_count": 14,
+      "request_count": 64,
+      "attempt_count": 252,
+      "fill_count": 67,
+      "impression_count": 28,
       "click_count": 0,
-      "revenue_usd": 0.046122,
-      "net_revenue_usd": 0.0392037,
-      "revenue_krw": 62
+      "revenue_usd": 0.130382,
+      "net_revenue_usd": 0.1108247,
+      "revenue_krw": 176
     }
   ]
 }
